@@ -739,3 +739,17 @@ html:has(.gov-page){scroll-padding-top:118px}
 .section-deep .case-note{color:#BFDCCB}
 .section-deep .case-card:focus-visible{outline-color:#fff}
 .section-deep .case-card:hover{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+
+/* contact: deep green closing band */
+.contact-deep .contact-intro{color:#E3EFE8}
+.contact-deep .call-steps li{border-top-color:#8FBFA6}
+.contact-deep .call-steps li::before{color:var(--gold)}
+.contact-deep .call-steps h3{color:#fff}
+.contact-deep .call-steps p{color:#D6E4DB}
+.contact-deep .calendly-inline{border-color:#4A7A62}
+.contact-deep .calendly-fallback a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.contact-deep .write-first{border-top-color:#4A7A62}
+.contact-deep .write-first h3{color:#fff}
+.contact-deep .write-first p{color:#D6E4DB}
+.contact-deep .form{border-color:transparent}
+.contact-deep .form-status{color:var(--ink)}
