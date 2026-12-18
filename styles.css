@@ -713,3 +713,17 @@ html:has(.gov-page){scroll-padding-top:118px}
 .chip-n{font-family:var(--mono);font-size:.72rem;opacity:.7}
 .insight-topic{font-size:.82rem;color:var(--green);font-weight:500}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* card tags: topic color + keywords */
+.insight-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.insight-card .tag{font-family:inherit;text-transform:none;letter-spacing:0;display:inline-block;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);font-size:.76rem;line-height:1.4}
+.insight-card .tag-topic{font-weight:600;border-color:transparent}
+.insight-card .t-process{background:#DCEBE2;color:#0f5a3c}
+.insight-card .t-governance{background:#E1E9F4;color:#27466E}
+.insight-card .t-design{background:#FBEFC4;color:#6B4E00}
+.insight-card .t-delivery{background:#DDEEF0;color:#1B5560}
+.insight-card[data-topic="process"]{border-top-color:#0f5a3c}
+.insight-card[data-topic="governance"]{border-top-color:#3A6196}
+.insight-card[data-topic="design"]{border-top-color:#f5b800}
+.insight-card[data-topic="delivery"]{border-top-color:#2A7F8C}
+.insight-card[data-topic]:hover{border-color:var(--line)}

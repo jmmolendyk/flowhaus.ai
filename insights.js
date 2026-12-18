@@ -31,8 +31,16 @@
     a.appendChild(el("span", "insight-type", item.type || "Article"));
     a.appendChild(el("h3", "", item.title));
     if (item.summary) a.appendChild(el("p", "", item.summary));
-    var tl = (item.topics || []).map(topicLabel).filter(Boolean).join(" · ");
-    if (tl) a.appendChild(el("span", "insight-topic", tl));
+    var tops = (item.topics || []).filter(topicLabel);
+    if (tops.length) a.setAttribute("data-topic", tops[0]);
+    var tags = el("span", "insight-tags");
+    tops.forEach(function (k) { tags.appendChild(el("span", "tag tag-topic t-" + k, topicLabel(k))); });
+    (item.keywords || []).filter(function (w) {
+      return !tops.some(function (k) { return topicLabel(k).toLowerCase() === w.toLowerCase(); });
+    }).slice(0, 3).forEach(function (w) {
+      tags.appendChild(el("span", "tag", w.charAt(0).toUpperCase() + w.slice(1)));
+    });
+    if (tags.childNodes.length) a.appendChild(tags);
     a.appendChild(el("span", "insight-meta", [fmt(item.date), item.readTime].filter(Boolean).join(" · ")));
     return a;
   }
