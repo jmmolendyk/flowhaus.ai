@@ -15,12 +15,24 @@
     var dt = new Date(d + "T12:00:00");
     return isNaN(dt) ? d : dt.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
   }
+  var TOPICS = [
+    { key: "process", label: "Process Engineering" },
+    { key: "governance", label: "AI Governance" },
+    { key: "design", label: "Human-Centered Design" },
+    { key: "delivery", label: "Product Delivery" }
+  ];
+  function topicLabel(k) {
+    for (var i = 0; i < TOPICS.length; i++) if (TOPICS[i].key === k) return TOPICS[i].label;
+    return "";
+  }
   function card(item) {
     var a = el("a", "insight-card");
     a.href = "/insights/" + item.slug + "/";
     a.appendChild(el("span", "insight-type", item.type || "Article"));
     a.appendChild(el("h3", "", item.title));
     if (item.summary) a.appendChild(el("p", "", item.summary));
+    var tl = (item.topics || []).map(topicLabel).filter(Boolean).join(" · ");
+    if (tl) a.appendChild(el("span", "insight-topic", tl));
     a.appendChild(el("span", "insight-meta", [fmt(item.date), item.readTime].filter(Boolean).join(" · ")));
     return a;
   }
@@ -41,7 +53,45 @@
   }
   var list = $("#insight-list");
   if (list) {
-    if (all.length) render(list, all);
-    else list.appendChild(el("p", "insight-empty", "Articles are on the way."));
+    var bar = $("#insight-filters"), status = $("#insight-status");
+    var active = "all";
+    function has(item, k) { return k === "all" || (item.topics || []).indexOf(k) !== -1; }
+    function show(k) {
+      active = k;
+      var items = all.filter(function (i) { return has(i, k); });
+      if (items.length) render(list, items);
+      else { list.textContent = ""; list.appendChild(el("p", "insight-empty", "No articles in this topic yet.")); }
+      if (bar) {
+        var bs = bar.querySelectorAll("button");
+        for (var j = 0; j < bs.length; j++) bs[j].setAttribute("aria-pressed", bs[j].getAttribute("data-topic") === k ? "true" : "false");
+      }
+      if (status) status.textContent = k === "all" ? "Showing all " + items.length + " items" : "Showing " + items.length + " " + (items.length === 1 ? "item" : "items") + " in " + topicLabel(k);
+    }
+    if (!all.length) {
+      list.appendChild(el("p", "insight-empty", "Articles are on the way."));
+    } else {
+      if (bar) {
+        var defs = [{ key: "all", label: "All" }].concat(TOPICS.filter(function (t) {
+          return all.some(function (i) { return has(i, t.key); });
+        }));
+        defs.forEach(function (t) {
+          var n = all.filter(function (i) { return has(i, t.key); }).length;
+          var b = el("button", "chip");
+          b.type = "button";
+          b.setAttribute("data-topic", t.key);
+          b.setAttribute("aria-pressed", "false");
+          b.appendChild(document.createTextNode(t.label));
+          b.appendChild(el("span", "chip-n", String(n)));
+          b.addEventListener("click", function () {
+            show(t.key);
+            try { history.replaceState(null, "", t.key === "all" ? location.pathname : "#topic=" + t.key); } catch (e) {}
+          });
+          bar.appendChild(b);
+        });
+        bar.hidden = false;
+      }
+      var m = /topic=([a-z]+)/.exec(location.hash);
+      show(m && TOPICS.some(function (t) { return t.key === m[1]; }) ? m[1] : "all");
+    }
   }
 })();

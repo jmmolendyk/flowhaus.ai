@@ -703,3 +703,13 @@ html:has(.gov-page){scroll-padding-top:118px}
 .prose sup a,.prose a[href^="#ref-"]{text-decoration:none}
 @media(max-width:640px){.series-list li{grid-template-columns:36px 1fr}}
 .prose tbody th{font-family:inherit;font-size:inherit;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:600}
+
+/* insights topic filter chips */
+.insight-filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font:500 .92rem var(--sans,inherit);cursor:pointer}
+.chip:hover{border-color:var(--green)}
+.chip:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.chip-n{font-family:var(--mono);font-size:.72rem;opacity:.7}
+.insight-topic{font-size:.82rem;color:var(--green);font-weight:500}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
