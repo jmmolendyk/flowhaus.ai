@@ -56,8 +56,20 @@
   var strip = $("#insight-grid");
   if (strip && all.length) {
     var limit = parseInt(strip.getAttribute("data-limit"), 10) || 3;
-    render(strip, all.slice(0, limit));
-    $("#insights").hidden = false;
+    var topic = strip.getAttribute("data-topic");
+    var page = strip.getAttribute("data-page");
+    var pool = all;
+    if (topic || page) {
+      var pinned = all.filter(function (i) { return page && (i.pages || []).indexOf(page) !== -1; });
+      var byTopic = all.filter(function (i) { return topic && (i.topics || []).indexOf(topic) !== -1 && pinned.indexOf(i) === -1; });
+      pool = pinned.concat(byTopic);
+      var more = $("#insights .strip-all");
+      if (more && topic) more.setAttribute("href", "/insights/#topic=" + topic);
+    }
+    if (pool.length) {
+      render(strip, pool.slice(0, limit));
+      $("#insights").hidden = false;
+    }
   }
   var list = $("#insight-list");
   if (list) {

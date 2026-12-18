@@ -753,3 +753,7 @@ html:has(.gov-page){scroll-padding-top:118px}
 .contact-deep .write-first p{color:#D6E4DB}
 .contact-deep .form{border-color:transparent}
 .contact-deep .form-status{color:var(--ink)}
+
+/* related-articles strip on process/progressive pages */
+.proc-page #insights{background:#E7F1EB;border-color:#CBDDD2}
+.prog-page #insights{background:#E7F1EB;border-color:#CBDDD2}

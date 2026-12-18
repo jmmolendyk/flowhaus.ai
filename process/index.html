@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="/styles.css?v=20261167">
+  <link rel="stylesheet" href="/styles.css?v=20261169">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -225,6 +225,20 @@
       </div>
     </section>
 
+    <!-- RELATED ARTICLES (hidden until a matching article exists in data/insights.js) -->
+    <section class="insights-strip" id="insights" aria-labelledby="insights-title" hidden>
+      <div class="wrap">
+        <div class="strip-head">
+          <div>
+            <p class="kicker">Related articles</p>
+            <h2 id="insights-title" class="strip-title">Process engineering in practice</h2>
+          </div>
+          <a class="strip-all" href="/insights/#topic=process">All insights &rarr;</a>
+        </div>
+        <div class="insight-grid" id="insight-grid" data-limit="3" data-topic="process" data-page="process"></div>
+      </div>
+    </section>
+
     <!-- QUESTIONS -->
     <section class="section" id="questions" aria-labelledby="questions-title">
       <div class="wrap">
@@ -252,6 +266,8 @@
       <p><a href="https://www.linkedin.com/in/johnmolendyk" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
     </div>
   </footer>
-  <script src="/page.js?v=20261167"></script>
+  <script src="/data/insights.js?v=20261169"></script>
+  <script src="/insights.js?v=20261169"></script>
+  <script src="/page.js?v=20261169"></script>
 </body>
 </html>
