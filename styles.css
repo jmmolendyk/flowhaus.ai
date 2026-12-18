@@ -727,3 +727,15 @@ html:has(.gov-page){scroll-padding-top:118px}
 .insight-card[data-topic="design"]{border-top-color:#f5b800}
 .insight-card[data-topic="delivery"]{border-top-color:#2A7F8C}
 .insight-card[data-topic]:hover{border-color:var(--line)}
+
+/* homepage section rhythm: white / stone / mint, one deep-green band */
+.section-mint,#progressive{background:#E7F1EB;border-top:1px solid #CBDDD2;border-bottom:1px solid #CBDDD2}
+#insights{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#approach{border-top:1px solid var(--line)}
+.section-deep{background:var(--green);border:0;border-top:3px solid var(--gold)}
+.section-deep .kicker{color:#BFDCCB}
+.section-deep .section-title{color:#fff}
+.section-deep .work-intro{color:#E3EFE8}
+.section-deep .case-note{color:#BFDCCB}
+.section-deep .case-card:focus-visible{outline-color:#fff}
+.section-deep .case-card:hover{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
