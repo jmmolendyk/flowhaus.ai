@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building Governance Into AI From the Beginning | Flowhaus.ai</title>
+  <meta name="description" content="Translate governance expectations into requirements, technical controls, evaluation criteria and operating practices using a mortgage document readiness agent as an example.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://flowhaus.ai/insights/building-governance-into-ai-from-the-beginning/">
+  <meta property="og:title" content="Building Governance Into AI From the Beginning">
+  <meta property="og:description" content="Translate governance expectations into requirements, technical controls, evaluation criteria and operating practices using a mortgage document readiness agent as an example.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://flowhaus.ai/insights/building-governance-into-ai-from-the-beginning/">
+  <meta property="og:image" content="https://flowhaus.ai/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css?v=20261161">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Building Governance Into AI From the Beginning",
+    "datePublished": "2026-11-28",
+    "author": {"@type": "Person", "name": "John Molendyk", "url": "https://flowhaus.ai/"},
+    "publisher": {"@type": "Organization", "name": "Flowhaus.ai", "url": "https://flowhaus.ai/"},
+    "mainEntityOfPage": "https://flowhaus.ai/insights/building-governance-into-ai-from-the-beginning/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Flowhaus.ai home">
+        <svg class="brand-mark" viewBox="0 0 40 48" aria-hidden="true">
+          <path d="M15 44 L18 14 H22 L25 44 Z" fill="currentColor"/>
+          <rect x="16.5" y="9" width="7" height="5" fill="currentColor" opacity=".55"/>
+          <path d="M16 9 L20 3 L24 9 Z" fill="currentColor"/>
+          <rect x="10" y="44" width="20" height="2" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">flowhaus<span>.ai</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Primary">
+        <a href="/#approach">Approach</a>
+        <a href="/process/">Process</a>
+        <a href="/governance/">AI Governance</a>
+        <a href="/insights/">Insights</a>
+        <a href="/#about">About</a>
+        <a href="/#work">Past work</a>
+        <a class="btn btn-small" href="/#contact">Book a call</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="article">
+      <div class="wrap">
+        <a class="back-link" href="/insights/">&larr; All insights</a>
+        <header class="article-head">
+          <p class="insight-type">Article</p>
+          <h1>Building Governance Into AI From the Beginning</h1>
+          <p class="article-meta">By John Molendyk &middot; Nov 28, 2026 &middot; 7 min read</p>
+          <p class="series-kicker">AI Enablement: Moving Forward with Confidence &middot; Article 6 of 12</p>
+        </header>
+        <div class="prose">
+          <p class="lede">When we talk about AI governance, much of the conversation centers around policies, frameworks, risk assessments and oversight. How do we translate these into the products and processes we're building?</p>
+<p>Take an AI agent being developed to review mortgage application documents. The organization has established policies around the use of customer information, access to internal systems and the responsibilities of employees reviewing applications.</p>
+<p>What information can the agent access? What can it do with that information? Under what circumstances can it act independently, and when does it need to involve someone?</p>
+<p>The answers to these governance questions establish requirements for the design, development and evaluation of the agent. This is where governance and technology delivery come together.</p>
+<h2>Starting with purpose</h2>
+<p>The controls we build into an AI application should reflect what it's intended to accomplish and the responsibilities assigned to it.</p>
+<p>The purpose of our mortgage agent is to determine whether an application contains the documentation necessary to move forward in the lending process. Its responsibilities may include identifying missing documents, checking information for inconsistencies and preparing requests for additional information.</p>
+<p>The agent isn't responsible for determining whether a loan should be approved or declined. Its role is to prepare the application for that determination to be made later in the process.</p>
+<p>Establishing this distinction early informs the capabilities the agent needs, the information it requires and the decisions that remain outside its responsibilities. It also establishes the scope within which we can begin assessing the risks associated with its use.</p>
+<h2>Translating governance into requirements</h2>
+<p>An organization may have a policy stating that AI applications should only access information necessary to perform their intended functions. For the team developing our mortgage agent, that policy raises some practical questions.</p>
+<p>Which documents does the agent need to access? Does it need access to the entire loan record or only specific information? Can it modify existing records? Where can it send information, and what information can it retain?</p>
+<p>The answers shape how permissions are configured, how information is retrieved, which tools the agent can use and what actions it can perform.</p>
+<p>Some requirements can be addressed through the instructions we give the agent. Others need to be enforced through the systems and services it interacts with. Instructing an agent not to modify a loan record is different from configuring its access so that it cannot modify that record.</p>
+<p>OWASP's guidance on agentic application security identifies risks involving agent identity, privileges and tool misuse [<a href="#ref-1">1</a>].</p>
+<p>When designing these applications, we need to distinguish between requirements that depend on the behavior of AI and controls that can be enforced independently of it.</p>
+<h2>Designing controls around the work</h2>
+<p>The responsibilities we assign to people and AI should inform the controls we build into the process.</p>
+<p>Our mortgage agent might identify that a required document is missing and prepare a request for the borrower. Under defined conditions, that request could be sent automatically. When information conflicts or a request falls outside established criteria, a loan processor may need to review it.</p>
+<p>Business rules can determine which requests can be sent automatically, limit the information included in those requests and prevent repeated communications about the same issue.</p>
+<p>These controls protect customer information, reduce unnecessary work and support a better experience for the borrower. They're also part of the functional design of the process.</p>
+<p>The objective is to address meaningful risks while allowing the work to progress without unnecessary intervention.</p>
+<h2>Designing for failure</h2>
+<p>When designing conventional software, we establish what should happen when a system becomes unavailable, information is missing or an operation cannot be completed.</p>
+<p>AI introduces additional ways in which a process can fail. The technology may confidently produce an incorrect interpretation, overlook relevant information or attempt to take an inappropriate action.</p>
+<p>What happens if our mortgage agent incorrectly identifies a document as missing? What if it associates information from one borrower with another? What if instructions embedded within a submitted document attempt to influence the agent's behavior?</p>
+<p>These scenarios inform requirements for validating information, restricting actions, limiting repeated attempts and determining when the agent must stop or request assistance.</p>
+<p>We also need to design for recovery. Can an incorrect action be reversed? Does the person responsible for resolving the issue have enough information to determine what happened? Can the process continue if the agent becomes unavailable?</p>
+<p>The effort we put into designing for failure should reflect the likelihood and consequences of those failures.</p>
+<h2>Establishing how we'll evaluate performance</h2>
+<p>Part of establishing a requirement is determining how we'll know whether it has been met.</p>
+<p>For our mortgage agent, we need to evaluate how accurately it identifies missing documents, recognizes inconsistencies and determines when information requires further review.</p>
+<p>Can it distinguish between documents that look similar but serve different purposes? Does it appropriately handle incomplete or conflicting information? Does it stay within its assigned responsibilities when presented with unexpected instructions?</p>
+<p>NIST's Generative Artificial Intelligence Profile provides guidance on pre-deployment testing and evaluation, including the importance of the context in which AI will be used [<a href="#ref-2">2</a>].</p>
+<p>For our agent, this means testing with representative mortgage documentation under conditions it will encounter in the lending process, rather than relying solely on general model benchmarks.</p>
+<p>We also need to verify that the controls we've established work as intended. If the agent is restricted from modifying loan records, testing should demonstrate that an attempted unauthorized modification is prevented.</p>
+<p>Evaluation should extend beyond the agent to the performance of the broader process. Is the agent helping prepare applications more quickly? Are borrowers receiving fewer unnecessary requests for information? How much work is being introduced through the need to review and correct its outputs?</p>
+<p>Establishing evaluation criteria during design defines what we'll need to demonstrate before introducing the application into production and what we should continue to measure once it's in use.</p>
+<h2>Designing for operational visibility</h2>
+<p>Once AI becomes part of a business process, those responsible for it need visibility into how it's operating. Designing for that visibility involves deciding what information people need, how they'll obtain it and what decisions it should support.</p>
+<p>Google's ML Test Score research identified testing and monitoring practices for production machine learning systems. Although the work predates today's generative AI agents, its emphasis on data, system behavior and operational performance remains relevant [<a href="#ref-3">3</a>].</p>
+<p>For our mortgage agent, we may need visibility into the work it's performing, the exceptions it encounters, the actions it takes and the circumstances in which people intervene.</p>
+<p>How frequently does the agent attempt actions outside its permitted boundaries? How often do employees correct its findings? Are certain types of applications requiring more human involvement than we anticipated?</p>
+<p>This information contributes to both governance and performance management. It can reveal where controls need to be strengthened, where the process needs improvement and whether the agent is delivering the value expected from it.</p>
+<p>Visibility alone, however, doesn't give people control over how the agent operates. Depending on the consequences of its actions, authorized people may need the ability to adjust operating limits, restrict capabilities or temporarily suspend the agent.</p>
+<p>Designing these capabilities into the application supports ongoing oversight and more informed decisions about whether to expand its responsibilities over time.</p>
+<h2>Connecting decisions to implementation</h2>
+<p>Throughout the design and development of an AI application, we make decisions about its purpose, data, capabilities, responsibilities and controls.</p>
+<p>Those decisions should remain connected to what gets built and how it's evaluated.</p>
+<p>If we've identified a risk associated with unauthorized access to customer information, we should be able to identify the requirements and controls intended to address that risk, how those controls were tested and what the results demonstrated.</p>
+<p>This traceability becomes particularly valuable as the application evolves. Introducing a new data source, expanding an agent's capabilities or changing the underlying AI model may affect the assumptions that informed the original design.</p>
+<p>Maintaining these connections makes it possible to identify which requirements are affected, what needs to be evaluated again and whether existing controls remain appropriate.</p>
+<p>The value of this documentation isn't simply in demonstrating that a governance activity took place. It's in establishing what was decided, why it was decided and whether the implementation continues to reflect those decisions.</p>
+<h2>Governance as an engineering and design consideration</h2>
+<p>Much of the value governance contributes to AI comes from how it informs the decisions we make while designing and building products.</p>
+<p>When governance is integrated into product development, its requirements become part of the product's specifications. Its controls become part of the implementation, and its evaluation criteria become part of how we verify and manage performance.</p>
+<p>Building governance into the product doesn't eliminate the need for oversight, independent review or formal approval where appropriate. It changes how much of the work necessary to support those activities is accomplished during development.</p>
+<p>Rather than discovering governance requirements after important product decisions have been made, we address them while we're still determining how the product should work.</p>
+<p>Governance becomes part of how we design, build and evaluate the solution, rather than something we apply to it afterward.</p>
+
+
+        </div>
+        <aside class="article-author"><h2>About the author</h2><p>John Molendyk is the founder and principal consultant at <a href="https://flowhaus.ai">Flowhaus.ai</a>. With more than 20 years of experience across financial services, healthcare and technology, his work brings together AI governance, process engineering, human-centered design and enterprise technology implementation. He focuses on helping organizations rethink how work is done, designing AI-enabled processes that are effective, reliable and appropriately governed.</p></aside>
+        <section class="article-refs" aria-labelledby="refs-h"><h2 id="refs-h">References</h2><ol><li id="ref-1">OWASP GenAI Security Project. <a href="https://genai.owasp.org/">Top 10 for Agentic Applications</a>.</li><li id="ref-2">NIST. (2024). Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile. <a href="https://doi.org/10.6028/NIST.AI.600-1">NIST AI 600-1</a>.</li><li id="ref-3">Breck, E., et al. (2017). The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction. <a href="https://doi.org/10.1109/BigData.2017.8258038">https://doi.org/10.1109/BigData.2017.8258038</a>.</li></ol></section>
+        <p class="series-link">Part of the series <a href="/insights/moving-forward-with-confidence/">AI Enablement: Moving Forward with Confidence</a></p>
+        <nav class="series-nav" aria-label="Series navigation"><div><a href="/insights/designing-ai-around-people-processes-and-decisions/">&larr; Article 5: Designing AI Around People, Processes and Decisions</a></div><div><a href="/insights/when-an-ai-prototype-becomes-a-business-system/">Article 7: When an AI Prototype Becomes a Business System &rarr;</a></div></nav>
+        <aside class="article-cta">
+          <h2>Want to talk it through?</h2>
+          <p>Book a 30-minute discovery call to talk about where you are with AI and whether I can help.</p>
+          <a class="btn" href="/#contact">Book a discovery call</a>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-frameworks"><p><span>Governance frameworks</span>NIST AI RMF · ISO/IEC 42001 · EU AI Act · OECD AI Principles · Privacy &amp; data governance</p></div>
+    <div class="wrap footer-row">
+      <p>&copy; <span id="year">2026</span> Flowhaus.ai</p>
+      <p><a href="https://www.linkedin.com/in/johnmolendyk" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    </div>
+  </footer>
+  <script src="/page.js?v=20261161"></script>
+</body>
+</html>

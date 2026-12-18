@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Designing AI Agents That Organizations Can Depend On | Flowhaus.ai</title>
+  <meta name="description" content="Design agent workflows around appropriate autonomy, bounded responsibilities, information validation, exception handling and recovery.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://flowhaus.ai/insights/designing-ai-agents-that-organizations-can-depend-on/">
+  <meta property="og:title" content="Designing AI Agents That Organizations Can Depend On">
+  <meta property="og:description" content="Design agent workflows around appropriate autonomy, bounded responsibilities, information validation, exception handling and recovery.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://flowhaus.ai/insights/designing-ai-agents-that-organizations-can-depend-on/">
+  <meta property="og:image" content="https://flowhaus.ai/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css?v=20261161">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Designing AI Agents That Organizations Can Depend On",
+    "datePublished": "2026-12-05",
+    "author": {"@type": "Person", "name": "John Molendyk", "url": "https://flowhaus.ai/"},
+    "publisher": {"@type": "Organization", "name": "Flowhaus.ai", "url": "https://flowhaus.ai/"},
+    "mainEntityOfPage": "https://flowhaus.ai/insights/designing-ai-agents-that-organizations-can-depend-on/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Flowhaus.ai home">
+        <svg class="brand-mark" viewBox="0 0 40 48" aria-hidden="true">
+          <path d="M15 44 L18 14 H22 L25 44 Z" fill="currentColor"/>
+          <rect x="16.5" y="9" width="7" height="5" fill="currentColor" opacity=".55"/>
+          <path d="M16 9 L20 3 L24 9 Z" fill="currentColor"/>
+          <rect x="10" y="44" width="20" height="2" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">flowhaus<span>.ai</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Primary">
+        <a href="/#approach">Approach</a>
+        <a href="/process/">Process</a>
+        <a href="/governance/">AI Governance</a>
+        <a href="/insights/">Insights</a>
+        <a href="/#about">About</a>
+        <a href="/#work">Past work</a>
+        <a class="btn btn-small" href="/#contact">Book a call</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="article">
+      <div class="wrap">
+        <a class="back-link" href="/insights/">&larr; All insights</a>
+        <header class="article-head">
+          <p class="insight-type">Article</p>
+          <h1>Designing AI Agents That Organizations Can Depend On</h1>
+          <p class="article-meta">By John Molendyk &middot; Dec 5, 2026 &middot; 10 min read</p>
+          <p class="series-kicker">AI Enablement: Moving Forward with Confidence &middot; Article 8 of 12</p>
+        </header>
+        <div class="prose">
+          <p class="lede">Much of the interest surrounding AI agents centers around their ability to work independently. They interpret information, determine what activities need to be performed, interact with systems and take actions on behalf of people.</p>
+<p>As we begin introducing these capabilities into business processes, we need to consider more than how well an agent performs an individual task. We need to understand how its work contributes to the larger process, how it interacts with people and other technologies, and what happens when it encounters circumstances it isn't equipped to handle.</p>
+<p>Some of the most important decisions we make about agents will have less to do with the capabilities of the underlying AI and more to do with how we design the work around those capabilities.</p>
+<h2>Start with the workflow, not the agent</h2>
+<p>Consider a healthcare organization introducing AI to help prepare patient referrals for specialist review. The process involves gathering information from several sources, identifying missing documentation, checking administrative requirements and communicating with the people responsible for resolving outstanding issues.</p>
+<p>As we examine the activities within this process, we can begin to distinguish between three participants in an agentic workflow: people, AI agents and conventional (software) systems.</p>
+<p>People bring professional judgment, an understanding of context and relationships, and the authority to make certain decisions. Agents can interpret information, recognize patterns, investigate discrepancies and perform activities that require some degree of reasoning. Conventional software systems reliably perform activities such as applying business rules, updating records and transferring information between systems; without the use of AI.</p>
+<p>In our referral example, AI might identify relevant information within clinical documentation, while conventional software determines whether required administrative fields have been completed. Clinical decisions remain with humans, or in this instance, qualified healthcare professionals. Understanding the nature of each activity allows us to make more deliberate decisions about how it should be performed.</p>
+<h2>Breaking down the work</h2>
+<p>One of the benefits of decomposing a workflow into smaller activities is that it allows us to be more specific about what we're asking AI to accomplish.</p>
+<p>Rather than instructing an agent to review a patient referral and determine whether it's ready for specialist review, we could break that responsibility down into a series of activities:</p>
+<ul>
+<li><blockquote>
+<p>Identify the referral type and applicable administrative requirements.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Retrieve the relevant patient documentation.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Identify information within the documentation that satisfies those requirements.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Identify missing or conflicting information.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Prepare a summary of outstanding issues for the referral coordinator.</p>
+</blockquote></li>
+</ul>
+<p>Each activity has a purpose, requires certain information and produces a result that contributes to the next activity.</p>
+<p>Breaking down the work in this way helps us understand dependencies, establish more specific requirements and determine where validation is needed. It also allows us to evaluate individual capabilities and identify where problems are occurring without having to treat the entire workflow as a single AI task.</p>
+<p>The objective isn't to decompose every activity into the smallest possible unit. It's to reach a level of detail where we can meaningfully define, implement and evaluate the work without introducing unnecessary complexity.</p>
+<h2>Designing for an appropriate level of autonomy</h2>
+<p>An agent doesn't necessarily need the ability to determine every step of a process. In many circumstances, we already understand what needs to happen and in what order.</p>
+<p>Anthropic's engineering guidance distinguishes between workflows that follow predefined execution paths and agents that dynamically determine how to accomplish their objectives. It recommends starting with simpler architectures and introducing additional complexity where it provides a meaningful benefit [<a href="#ref-1">1</a>].</p>
+<p>In our referral example, there may be little value in asking an agent to independently determine the sequence of administrative checks every time it receives a referral. We could assign it responsibility for interpreting documentation while other parts of the system manage sequencing, validation and routing.</p>
+<p>There may, however, be value in allowing an agent to determine which authorized information source to consult when investigating an inconsistency. The nature of the discrepancy could influence what information it needs and how it goes about finding it.</p>
+<p>These are two different levels of autonomy within the same workflow.</p>
+<p>Rather than establishing a single level of autonomy for an entire agent or process, we can consider where independence contributes to the effectiveness of the work and where a more structured approach provides greater reliability. These perspectives are built into safeguards and boundaries as well as the overall process.</p>
+<h2>When specialization makes sense</h2>
+<p>As we develop an understanding of the capabilities needed within a workflow, we may also identify reasons to distribute responsibilities across multiple agents.</p>
+<p>An agent responsible for retrieving and interpreting documentation may have different requirements from one responsible for evaluating the completeness of a referral or preparing a communication. Separating these responsibilities could allow us to use different models, provide more focused operating instructions or independently evaluate certain capabilities.</p>
+<p>Specialized agents may also provide capabilities that can be reused across other business processes.</p>
+<p>There are tradeoffs, however. Introducing additional agents creates more interactions to manage, more opportunities for information to be misunderstood, more opportunities for unbounded behavior to occur, and potentially greater operating costs.</p>
+<p>Research by Cemri and colleagues examining multi-agent systems identified failures associated with system design, coordination between agents, and verification and termination [<a href="#ref-2">2</a>]. Although the research was conducted using particular agent frameworks and benchmark tasks, it highlights problems we should consider when designing workflows that depend on multiple agents.</p>
+<p>The decision to introduce another agent should be supported by an understanding of what that specialization contributes to the workflow. A separate agent may improve the quality of an activity, but we need to establish whether that improvement contributes to a better overall result in some way, not just creation of another agent.</p>
+<h2>Designing how information moves through the workflow</h2>
+<p>As we assign responsibilities to different participants, we also need to define the information that moves between them.</p>
+<p>Imagine our referral agent incorrectly interpreting a statement within clinical documentation. That interpretation might then be used to determine whether an administrative requirement has been satisfied, prepare a communication or route the referral for review. Understanding what information each activity requires, what it produces and what the next activity can reasonably assume about that information.</p>
+<p>Has the information been retrieved directly from an authoritative source, or does it represent an interpretation made by AI? Has it been validated? Are there unresolved discrepancies or limitations that the next participant needs to be aware of?</p>
+<p>Where the consequences warrant it, we can introduce validation between activities, checking information against original sources, applying established rules or requiring human review before information is used elsewhere.</p>
+<p>These decisions influence both the quality of the workflow and our ability to investigate problems when they occur.</p>
+<h2>Introducing verification into the workflow</h2>
+<p>There are several ways we can design verification into the work an agent performs.</p>
+<p>For activities that require an agent to determine its own approach, we might have it develop a plan, execute that plan and verify that the required activities have been completed.</p>
+<p>We could also have an agent review its output against established quality criteria before passing it to the next activity.</p>
+<p>In our referral example, an agent preparing a summary for the coordinator might check that each outstanding requirement has been addressed, that relevant source documents are referenced and that unresolved discrepancies are clearly identified.</p>
+<p>There are limitations to having AI evaluate its own work. An agent may fail to recognize the same misunderstanding that contributed to an incorrect result in the first place. Having another agent review the work may help, but it doesn't necessarily provide independent assurance, particularly if both rely on the same information or model capabilities.</p>
+<p>We can also use independent software to verify objective requirements. Where interpretation is involved, we may need independent evaluation against source information or review by someone with the appropriate expertise.</p>
+<p>The type of verification should reflect what we're trying to establish and the consequences of an incorrect result.</p>
+<h2>Establishing operating boundaries</h2>
+<p>Our referral preparation agent needs access to certain patient information and the ability to perform specific activities. It doesn't need unrestricted access to patient records, the ability to modify clinical information or authority to determine whether a patient should receive treatment.</p>
+<p>We need to translate these distinctions into requirements that can be implemented.</p>
+<p>Which information sources can the agent access? Which tools can it use? What actions can it perform independently, and which require approval? Under what circumstances should it stop?</p>
+<p>Operating instructions communicate these expectations to the agent, but where the consequences warrant it, we also need mechanisms outside the model that enforce them.</p>
+<p>An agent instructed not to modify a patient record should not have the technical permissions to do so if modifying records is outside its responsibilities.</p>
+<p>We should also consider boundaries around execution itself. An agent investigating a discrepancy could repeatedly search for additional information without getting closer to a resolution. Limits on execution time, attempts, tool usage and spending help manage both the reliability and cost of the workflow.</p>
+<p>Establishing these boundaries allows us to give agents meaningful responsibilities without giving them more authority than the work requires.</p>
+<h2>Designing for exceptions and recovery</h2>
+<p>Designing a dependable workflow means planning for what happens when things break or stall.</p>
+<p>Information may be missing, records may conflict, systems may become unavailable or an activity may fail to be completed. Some of these situations can be anticipated and addressed through well-defined rules. Others may require investigation or human judgment.</p>
+<p>Consider an agent preparing a request for missing referral documentation. If the communication service becomes unavailable, the workflow may be designed to try again later.</p>
+<p>But what if the service received the original request and failed to confirm it? Another attempt could result in duplicate communications.</p>
+<p>Designing for these situations requires an understanding of what has already happened, what can safely be repeated and what needs further investigation. Maintaining a record of execution and using unique identifiers for consequential actions can help prevent work from being unnecessarily repeated.</p>
+<p>Anthropic's account of building its multi-agent research system describes some of the engineering challenges associated with maintaining execution state and recovering interrupted work [<a href="#ref-3">3</a>]. These are familiar software engineering problems that remain relevant when AI is responsible for directing some of the activities.</p>
+<p>We also need to consider the experience of the person receiving an exception.</p>
+<p>A referral coordinator should be able to understand why the agent stopped, what information it reviewed, what actions it took and what remains unresolved. Providing the right information at the point of intervention allows the coordinator to continue the work rather than reconstruct everything the agent has already done.</p>
+<p>A well-designed exception process contributes to both the reliability and efficiency of the workflow.</p>
+<h2>Documenting the workflow for implementation</h2>
+<p>As we make these design decisions, we're developing much of the information needed to implement the solution.</p>
+<p>A workflow diagram helps communicate how the process works, but it may not adequately communicate what an agent needs to know to perform a particular activity.</p>
+<p>For individual activities, we may need to document:</p>
+<ul>
+<li><blockquote>
+<p>The purpose of the activity and the conditions under which it begins.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Required information and authorized sources.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Operating instructions, business rules and permitted actions.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Expected outputs and how they will be validated.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Conditions that require intervention, escalation or termination.</p>
+</blockquote></li>
+</ul>
+<p>Some of this information becomes part of the agent's operating instructions. Other requirements are implemented through software, integrations, access permissions and controls.</p>
+<p>The same information can also inform the development of evaluation scenarios. If we've established what an activity should accomplish, what it must not do and how it should respond to certain conditions, we have a basis for determining whether the implementation meets those expectations.</p>
+<p>There is considerable value in maintaining these relationships as the solution evolves. When a business rule changes, we should be able to identify which activities, operating instructions, controls and evaluations are affected.</p>
+<p>Workflow documentation becomes a shared understanding of how the solution is intended to work and a means of maintaining that understanding throughout its operational life.</p>
+<h2>Evaluating the workflow as a whole</h2>
+<p>As we evaluate individual agents, we can examine how accurately they perform assigned activities, whether they select appropriate tools and whether they operate within established boundaries.</p>
+<p>But the organization ultimately depends on the performance of the process.</p>
+<p>Are referrals being prepared more quickly? Is the information provided to specialists complete and accurate? Are coordinators spending less time gathering documentation? Are patients experiencing fewer unnecessary delays?</p>
+<p>We also need to understand the effort and cost associated with achieving those results.</p>
+<p>Introducing another agent to validate documentation may improve accuracy, but it also introduces additional processing costs. Requiring human review at several points may reduce certain risks while introducing delays and additional work for the referral coordinator.</p>
+<p>These are design decisions we can evaluate through experimentation. Understanding the relationship between technical performance, process effectiveness and operating costs helps us determine where additional complexity is justified.</p>
+<p>The objective is to develop a workflow that delivers the quality of outcome the organization needs at an acceptable level of cost and risk.</p>
+<h2>Designing for dependability</h2>
+<p>The capabilities of AI agents give us considerable flexibility in how we design business processes. Making effective use of that flexibility requires us to be deliberate about the responsibilities we assign, the autonomy we provide and the mechanisms we put in place to support the work.</p>
+<p>Some workflows may benefit from agents capable of working with increased independence. Others may be more effective when AI performs specific activities within a largely predefined process.</p>
+<p>The dependability of an agentic workflow comes from how well its individual capabilities, information, controls and human responsibilities work together.</p>
+<p>Before introducing that workflow into production, however, we need evidence that it performs as intended, that its controls are effective and that the organization is prepared to operate it.</p>
+
+
+        </div>
+        <aside class="article-author"><h2>About the author</h2><p>John Molendyk is the founder and principal consultant at <a href="https://flowhaus.ai">Flowhaus.ai</a>. With more than 20 years of experience across financial services, healthcare and technology, his work brings together AI governance, process engineering, human-centered design and enterprise technology implementation. He focuses on helping organizations rethink how work is done, designing AI-enabled processes that are effective, reliable and appropriately governed.</p></aside>
+        <section class="article-refs" aria-labelledby="refs-h"><h2 id="refs-h">References</h2><ol><li id="ref-1">Anthropic (2024). <a href="https://www.anthropic.com/research/building-effective-agents">Building effective agents</a>. Engineering and practitioner guidance.</li><li id="ref-2">Cemri et al. (2025). <a href="https://arxiv.org/abs/2503.13657">Why Do Multi-Agent LLM Systems Fail?</a>. Research paper.</li><li id="ref-3">Anthropic (2025). <a href="https://www.anthropic.com/research/multi-agent-research-system">How we built our multi-agent research system</a>. Engineering case study.</li></ol></section>
+        <p class="series-link">Part of the series <a href="/insights/moving-forward-with-confidence/">AI Enablement: Moving Forward with Confidence</a></p>
+        <nav class="series-nav" aria-label="Series navigation"><div><a href="/insights/when-an-ai-prototype-becomes-a-business-system/">&larr; Article 7: When an AI Prototype Becomes a Business System</a></div><div><a href="/insights/is-your-ai-solution-ready-for-production/">Article 9: Is Your AI Solution Ready for Production? &rarr;</a></div></nav>
+        <aside class="article-cta">
+          <h2>Want to talk it through?</h2>
+          <p>Book a 30-minute discovery call to talk about where you are with AI and whether I can help.</p>
+          <a class="btn" href="/#contact">Book a discovery call</a>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-frameworks"><p><span>Governance frameworks</span>NIST AI RMF · ISO/IEC 42001 · EU AI Act · OECD AI Principles · Privacy &amp; data governance</p></div>
+    <div class="wrap footer-row">
+      <p>&copy; <span id="year">2026</span> Flowhaus.ai</p>
+      <p><a href="https://www.linkedin.com/in/johnmolendyk" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    </div>
+  </footer>
+  <script src="/page.js?v=20261161"></script>
+</body>
+</html>

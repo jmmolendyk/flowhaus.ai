@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When an AI Prototype Becomes a Business System | Flowhaus.ai</title>
+  <meta name="description" content="Explore the responsibilities, dependencies, costs and progressive deployment decisions that arise when an AI experiment becomes part of business operations.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://flowhaus.ai/insights/when-an-ai-prototype-becomes-a-business-system/">
+  <meta property="og:title" content="When an AI Prototype Becomes a Business System">
+  <meta property="og:description" content="Explore the responsibilities, dependencies, costs and progressive deployment decisions that arise when an AI experiment becomes part of business operations.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://flowhaus.ai/insights/when-an-ai-prototype-becomes-a-business-system/">
+  <meta property="og:image" content="https://flowhaus.ai/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css?v=20261161">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "When an AI Prototype Becomes a Business System",
+    "datePublished": "2026-12-02",
+    "author": {"@type": "Person", "name": "John Molendyk", "url": "https://flowhaus.ai/"},
+    "publisher": {"@type": "Organization", "name": "Flowhaus.ai", "url": "https://flowhaus.ai/"},
+    "mainEntityOfPage": "https://flowhaus.ai/insights/when-an-ai-prototype-becomes-a-business-system/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Flowhaus.ai home">
+        <svg class="brand-mark" viewBox="0 0 40 48" aria-hidden="true">
+          <path d="M15 44 L18 14 H22 L25 44 Z" fill="currentColor"/>
+          <rect x="16.5" y="9" width="7" height="5" fill="currentColor" opacity=".55"/>
+          <path d="M16 9 L20 3 L24 9 Z" fill="currentColor"/>
+          <rect x="10" y="44" width="20" height="2" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">flowhaus<span>.ai</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Primary">
+        <a href="/#approach">Approach</a>
+        <a href="/process/">Process</a>
+        <a href="/governance/">AI Governance</a>
+        <a href="/insights/">Insights</a>
+        <a href="/#about">About</a>
+        <a href="/#work">Past work</a>
+        <a class="btn btn-small" href="/#contact">Book a call</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="article">
+      <div class="wrap">
+        <a class="back-link" href="/insights/">&larr; All insights</a>
+        <header class="article-head">
+          <p class="insight-type">Article</p>
+          <h1>When an AI Prototype Becomes a Business System</h1>
+          <p class="article-meta">By John Molendyk &middot; Dec 2, 2026 &middot; 6 min read</p>
+          <p class="series-kicker">AI Enablement: Moving Forward with Confidence &middot; Article 7 of 12</p>
+        </header>
+        <div class="prose">
+          <p class="lede">An AI prototype helps us explore an idea, understand what's possible and determine whether an opportunity is worth pursuing.</p>
+<p>But something changes when we introduce that technology into a business process and begin to depend on it. People organize their work around it, other systems rely on the information it produces, and customers may be affected by the decisions it makes.</p>
+<p>The organization is taking on responsibility for sustaining both the performance of the technology and the work that depends on it.</p>
+<h2>What a prototype tells us</h2>
+<p>A team experimenting with AI to review incoming invoices might demonstrate that the technology can identify suppliers, extract payment information and recognize discrepancies between invoices and purchase orders. The results suggest an opportunity to reduce manual work.</p>
+<p>Introducing that capability into accounts payable raises a different set of questions. How will invoices reach the application? How will extracted information be validated? How will employees manage exceptions, and how will the application interact with financial systems?</p>
+<p>Research by Lavin and colleagues on machine learning readiness describes a progression from research through integration, deployment and maintenance [<a href="#ref-1">1</a>]. Earlier work by Breck and colleagues identifies testing and monitoring practices needed for production machine learning [<a href="#ref-2">2</a>].</p>
+<p>Although both predate today's AI agent architectures, they illustrate the distinction between demonstrating a technical capability and establishing that a system is ready for production.</p>
+<p>A successful prototype gives us a reason to pursue an opportunity. It doesn't establish that the organization is ready to depend on it.</p>
+<h2>What the organization is taking on</h2>
+<p>Introducing a business system creates ongoing responsibilities. The organization needs to maintain the technology, support the people using it and manage the systems and services it depends on.</p>
+<p>With AI, some of those dependencies may be less familiar. An application might rely on an externally hosted model, a service that retrieves internal documents or tools that enable it to interact with other systems. Changes to any of these could affect its performance.</p>
+<p>An application may have been working reliably for several months when its provider introduces a new model version. The new model might perform better in some respects, but will it continue to perform the tasks the organization depends on with the same level of reliability?</p>
+<p>Maintaining representative tests and recording the versions of important dependencies supports the evaluation of these changes.</p>
+<p>Decisions made during experimentation can also influence how difficult an application is to sustain. A temporary integration or manual workaround that made a prototype possible may become increasingly difficult to maintain as use expands.</p>
+<p>This is one way technical debt accumulates. Decisions that were appropriate during experimentation may need to be revisited before the organization can reasonably support the application in production.</p>
+<p>Identifying these limitations early informs the effort and investment required to develop the prototype into a business system.</p>
+<h2>Establishing ownership</h2>
+<p>During experimentation, responsibility often sits with the people developing the application. Once it becomes part of a business process, responsibility extends beyond the development team.</p>
+<p>The technology team may maintain the invoice application, but accounts payable remains responsible for the performance of the process.</p>
+<p>If the application begins producing more errors, who determines whether its performance remains acceptable? Who has the authority to restrict its use or approve changes to the types of invoices it can process?</p>
+<p>The people responsible for the business process need visibility into how the application affects operations. Those responsible for the technology need to understand the business consequences of the changes they make.</p>
+<p>Establishing ownership involves more than assigning responsibility for maintaining an application. It requires clarity about who makes decisions concerning its use, performance and continued development.</p>
+<p>Governance can establish these responsibilities and the relationship between them before problems arise.</p>
+<h2>Designing for everyday operating conditions</h2>
+<p>Once an application is in use, it needs to accommodate a variety of information and formats, changes in workload and interruptions to the systems it depends on.</p>
+<p>The invoice application may encounter unfamiliar document formats, duplicate submissions, changes to supplier information or periods when financial systems are unavailable.</p>
+<p>Even an application that performs well on most transactions can introduce operational problems. A growing number of difficult exceptions may leave employees struggling to resolve outstanding invoices, delaying payments and affecting other activities that depend on those transactions.</p>
+<p>Employees need the information and capabilities to resolve exceptions, but the organization also needs to account for the volume of work those exceptions create and the consequences of delays.</p>
+<p>What happens if the application becomes unavailable? As employees become accustomed to AI performing certain activities, the organization's capacity to perform that work manually may diminish.</p>
+<p>The greater our dependence on the technology, the more attention we need to give to maintaining continuity of the work it supports.</p>
+<h2>The cost of operating AI</h2>
+<p>During experimentation, a team might pay for access to a model, process a limited amount of information and spend some time reviewing results. Operating that capability as part of a business process introduces additional costs.</p>
+<p>Beyond the cost of using the model, there are expenses associated with system integrations, information storage, monitoring, maintenance and the effort required to review outputs and resolve exceptions.</p>
+<p>An application that reduces the time employees spend processing invoices may appear to provide considerable value. Its economic viability depends in part on what it costs the organization to achieve and sustain that improvement.</p>
+<p>The relationship between cost and value may also change as usage grows. Processing more information can increase operating costs, while distributing development and integration costs across a larger volume of work may improve the economics of the overall solution.</p>
+<p>Estimating these costs during development and refining those estimates through operational experience informs decisions about what we build and how we expand its use.</p>
+<h2>Moving into production progressively</h2>
+<p>Introducing AI into operations progressively gives the organization an opportunity to learn from its performance before becoming more dependent on it.</p>
+<p>Lavin and colleagues discuss progressive deployment techniques, including shadow and canary testing [<a href="#ref-1">1</a>]. Shadow testing enables a team to evaluate outputs without relying on them for live decisions. A canary deployment introduces the technology into live operations on a limited scale, where its performance can be evaluated under controlled conditions.</p>
+<p>The accounts payable department could initially compare the application's findings against existing reviews, then introduce it to a limited group of employees working with a defined set of suppliers.</p>
+<p>During this period, the organization can evaluate the accuracy of the application, its operating costs, the effort required to resolve exceptions and its contribution to overall processing times.</p>
+<p>The results inform decisions about expanding the types of invoices handled, increasing transaction volumes or reducing certain manual reviews. They may also indicate that the application should continue operating within its existing boundaries while improvements are made.</p>
+<p>The decision to expand its use should reflect both the demonstrated capabilities of the technology and the organization's readiness to become more dependent on it.</p>
+<p>This is a practical application of Progressive AI Governance. As the responsibilities of AI and the organization's dependence on it change, we reassess the controls, evaluation and oversight necessary to support its use.</p>
+<h2>Building something the organization can sustain</h2>
+<p>Not every AI application requires the same level of operational support. An internal application supporting occasional activities places different demands on the organization than one that becomes essential to financial transactions or customer services.</p>
+<p>The transition from experimentation to operational dependence isn't always deliberate. Employees begin using an application regularly, others discover its usefulness, and what started as an informal solution becomes part of an established way of working. The organization may already depend on the application without having made a formal decision to introduce it into production.</p>
+<p>Recognizing when that transition occurs enables us to establish appropriate ownership, support and governance without imposing unnecessary requirements on early experimentation.</p>
+<p>Moving beyond a prototype means building something the organization can sustain. That requires attention to the technology itself, the people responsible for it and the continuity of the work it supports.</p>
+<p>These responsibilities become particularly important as we introduce agents capable of performing multiple activities and taking actions on behalf of people. Designing those agents to operate reliably within a business process is the subject of the next article.</p>
+
+
+        </div>
+        <aside class="article-author"><h2>About the author</h2><p>John Molendyk is the founder and principal consultant at <a href="https://flowhaus.ai">Flowhaus.ai</a>. With more than 20 years of experience across financial services, healthcare and technology, his work brings together AI governance, process engineering, human-centered design and enterprise technology implementation. He focuses on helping organizations rethink how work is done, designing AI-enabled processes that are effective, reliable and appropriately governed.</p></aside>
+        <section class="article-refs" aria-labelledby="refs-h"><h2 id="refs-h">References</h2><ol><li id="ref-1">Lavin et al. (2022). Technology readiness levels for machine learning systems. Nature Communications. <a href="https://doi.org/10.1038/s41467-022-33128-9">https://doi.org/10.1038/s41467-022-33128-9</a></li><li id="ref-2">Breck et al. (2017). The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction. IEEE Big Data. <a href="https://research.google/pubs/the-ml-test-score-a-rubric-for-ml-production-readiness-and-technical-debt-reduction/">Google Research</a>.</li></ol></section>
+        <p class="series-link">Part of the series <a href="/insights/moving-forward-with-confidence/">AI Enablement: Moving Forward with Confidence</a></p>
+        <nav class="series-nav" aria-label="Series navigation"><div><a href="/insights/building-governance-into-ai-from-the-beginning/">&larr; Article 6: Building Governance Into AI From the Beginning</a></div><div><a href="/insights/designing-ai-agents-that-organizations-can-depend-on/">Article 8: Designing AI Agents That Organizations Can Depend On &rarr;</a></div></nav>
+        <aside class="article-cta">
+          <h2>Want to talk it through?</h2>
+          <p>Book a 30-minute discovery call to talk about where you are with AI and whether I can help.</p>
+          <a class="btn" href="/#contact">Book a discovery call</a>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-frameworks"><p><span>Governance frameworks</span>NIST AI RMF · ISO/IEC 42001 · EU AI Act · OECD AI Principles · Privacy &amp; data governance</p></div>
+    <div class="wrap footer-row">
+      <p>&copy; <span id="year">2026</span> Flowhaus.ai</p>
+      <p><a href="https://www.linkedin.com/in/johnmolendyk" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    </div>
+  </footer>
+  <script src="/page.js?v=20261161"></script>
+</body>
+</html>

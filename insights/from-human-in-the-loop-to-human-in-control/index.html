@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From Human in the Loop to Human in Control | Flowhaus.ai</title>
+  <meta name="description" content="Design the information, authority and intervention mechanisms people need to manage AI in production.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://flowhaus.ai/insights/from-human-in-the-loop-to-human-in-control/">
+  <meta property="og:title" content="From Human in the Loop to Human in Control">
+  <meta property="og:description" content="Design the information, authority and intervention mechanisms people need to manage AI in production.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://flowhaus.ai/insights/from-human-in-the-loop-to-human-in-control/">
+  <meta property="og:image" content="https://flowhaus.ai/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css?v=20261161">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "From Human in the Loop to Human in Control",
+    "datePublished": "2026-12-14",
+    "author": {"@type": "Person", "name": "John Molendyk", "url": "https://flowhaus.ai/"},
+    "publisher": {"@type": "Organization", "name": "Flowhaus.ai", "url": "https://flowhaus.ai/"},
+    "mainEntityOfPage": "https://flowhaus.ai/insights/from-human-in-the-loop-to-human-in-control/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Flowhaus.ai home">
+        <svg class="brand-mark" viewBox="0 0 40 48" aria-hidden="true">
+          <path d="M15 44 L18 14 H22 L25 44 Z" fill="currentColor"/>
+          <rect x="16.5" y="9" width="7" height="5" fill="currentColor" opacity=".55"/>
+          <path d="M16 9 L20 3 L24 9 Z" fill="currentColor"/>
+          <rect x="10" y="44" width="20" height="2" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">flowhaus<span>.ai</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Primary">
+        <a href="/#approach">Approach</a>
+        <a href="/process/">Process</a>
+        <a href="/governance/">AI Governance</a>
+        <a href="/insights/">Insights</a>
+        <a href="/#about">About</a>
+        <a href="/#work">Past work</a>
+        <a class="btn btn-small" href="/#contact">Book a call</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="article">
+      <div class="wrap">
+        <a class="back-link" href="/insights/">&larr; All insights</a>
+        <header class="article-head">
+          <p class="insight-type">Article</p>
+          <h1>From Human in the Loop to Human in Control</h1>
+          <p class="article-meta">By John Molendyk &middot; Dec 14, 2026 &middot; 8 min read</p>
+          <p class="series-kicker">AI Enablement: Moving Forward with Confidence &middot; Article 11 of 12</p>
+        </header>
+        <div class="prose">
+          <p class="lede">When discussing AI governance, we frequently refer to the importance of having a human in the loop. We establish circumstances under which someone needs to review an AI-generated recommendation, approve an action or make a decision before a process continues.</p>
+<p>But what about the people responsible for managing the performance of an AI-enabled process? What do they know about how the AI is operating, and what can they do when it isn't performing as expected?</p>
+<p>Putting a person in the workflow isn't the same as putting them in control. Both participation and operational control deserve attention as organizations become more dependent on AI.</p>
+<h2>Clarifying roles and responsibilities</h2>
+<p>In our mortgage example, a loan processor reviews discrepancies identified by an AI agent and resolves issues requiring human judgment. The process owner has a different responsibility. They're concerned with how effectively applications are being prepared, whether the agent is performing within acceptable limits and whether problems are developing elsewhere in the process.</p>
+<p>The technical team may be responsible for investigating problems with document interpretation, system integrations or changes in the performance of the underlying AI.</p>
+<p>Each of these responsibilities requires different information and capabilities. A loan processor reviewing an individual application needs access to the documents and information supporting the agent's findings. The process owner needs a broader view of performance, including the ability to investigate problems across multiple applications.</p>
+<p>These responsibilities should shape the information, interfaces and capabilities we design for the people working with and managing AI.</p>
+<h2>Designing information around decisions</h2>
+<p>In the previous article, we explored the relationship between technical performance, process effectiveness and business outcomes. These relationships should also inform how we design the tools people use to manage AI.</p>
+<p>A dashboard might display execution times, operating costs, exception rates and the number of activities performed. While these measures may be useful, a more meaningful starting point for its design is the decisions someone will need to make.</p>
+<p>Suppose the number of exceptions in the mortgage application process begins to increase. The process owner needs to determine whether the agent is performing differently or whether something about the work has changed.</p>
+<p>Perhaps a new document format has been introduced, documentation requirements have changed or the agent is having difficulty retrieving information from another system. Each of these circumstances calls for a different response.</p>
+<p>An interface designed around these decisions might show exceptions by document type, changes in performance over time and the circumstances under which employees are correcting the agent's findings. The process owner could investigate individual cases to determine what's contributing to the problem.</p>
+<p>We also need to account for what isn't immediately visible. Measuring the number of errors employees have corrected tells us little about errors that go unnoticed. Periodic sampling and independent evaluation can reveal problems that routine monitoring may miss. NIST's research on monitoring deployed AI systems addresses some of the challenges associated with detecting changes in performance and establishing sustainable monitoring practices [<a href="#ref-1">1</a>].</p>
+<p>Research by Amershi and colleagues provides guidelines for human-AI interaction, including communicating system capabilities, supporting correction and giving people control over system behavior [<a href="#ref-2">2</a>]. Although developed before contemporary AI agents, these guidelines remain relevant when designing the experience of the people responsible for their operation.</p>
+<p>The value of an operational dashboard comes from the decisions it supports, rather than the amount of information it displays.</p>
+<h2>Giving people the ability to intervene</h2>
+<p>Imagine our mortgage agent has been authorized to send routine requests directly to borrowers. The process owner notices an increase in unnecessary requests associated with a particular document type.</p>
+<p>If the solution has been designed to support this type of intervention, the process owner could require human approval of requests involving that document type while the problem is investigated. Other activities that continue to perform reliably could proceed without interruption.</p>
+<p>Without that capability, the organization may be left with two options: allow the agent to continue operating unchanged or suspend it entirely.</p>
+<p>There are several ways we might design operating controls around an agent:</p>
+<ul>
+<li><blockquote>
+<p>Adjusting the volume of work it performs within approved limits.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Introducing additional review or approval requirements.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Restricting the types of documents or transactions it handles.</p>
+</blockquote></li>
+<li><blockquote>
+<p>Temporarily suspending particular actions or capabilities.</p>
+</blockquote></li>
+</ul>
+<p>The appropriate controls depend on the work being performed and the consequences of continuing when something goes wrong.</p>
+<p>We should also establish the conditions under which intervention is necessary. A gradual increase in routine exceptions may warrant investigation, while an unauthorized disclosure of sensitive information may require immediate action regardless of how well the agent is otherwise performing.</p>
+<p>Establishing these conditions during design informs what we monitor, when someone needs to be notified and what actions should be available to them.</p>
+<h2>Managing autonomy as an operating condition</h2>
+<p>When first introducing the mortgage agent, we might require a loan processor to approve every request prepared for a borrower. As the organization gains confidence in its performance, certain types of requests may be approved for independent execution.</p>
+<p>The same approach could apply to transaction volumes, the complexity of applications handled or the range of activities the agent is authorized to perform.</p>
+<p>These adjustments can go in either direction. If performance changes, the organization can introduce additional review, reduce operating volumes or restrict certain capabilities.</p>
+<p>Autonomy becomes something the organization can manage as operating conditions change, rather than a characteristic of the agent that remains fixed throughout its life.</p>
+<p>Managing an agent within its approved operating conditions is different from changing the boundaries of what it's authorized to do.</p>
+<p>A process owner may have the authority to introduce additional review requirements or reduce transaction volumes. Expanding access to sensitive information, authorizing new actions or removing essential safeguards may require further evaluation and approval.</p>
+<p>This is a practical application of Progressive AI Governance. We can design flexibility into the operation of an agent while maintaining appropriate control over changes that introduce new responsibilities or consequences.</p>
+<h2>Managing the work when people intervene</h2>
+<p>Suppose the mortgage agent is processing several hundred applications when a problem is identified and some of its activities need to be suspended.</p>
+<p>What happens to the applications already in progress?</p>
+<p>Some may have been reviewed, others may be waiting for additional information, and requests may already have been sent to borrowers. The people taking responsibility for the work need to know where each application stands and what remains to be done.</p>
+<p>Suspending an agent prevents certain activities from continuing, but it doesn't necessarily reverse actions that have already taken place.</p>
+<p>Depending on the circumstances, some activities may safely finish while new work is prevented from starting. Others may need to be interrupted immediately. The process owner may also need to identify applications affected by the problem and determine whether corrective action is necessary.</p>
+<p>Operating controls need to account for what happens to the work when someone intervenes. Testing these circumstances before production can demonstrate whether people are able to intervene effectively and resume the work without introducing additional problems.</p>
+<h2>Learning from human intervention</h2>
+<p>When someone corrects an agent's findings or changes its operating conditions, their actions can reveal something about the performance of the solution.</p>
+<p>A loan processor repeatedly correcting the interpretation of a particular document may identify a limitation in the AI. A process owner introducing additional review requirements may have discovered circumstances that weren't represented during testing.</p>
+<p>Recording what prompted an intervention, what action was taken and what happened afterward makes this information available for further evaluation.</p>
+<p>Suppose unnecessary requests decrease after human approval is introduced for a particular document type. The process is now performing better, but the underlying problem with the agent may still exist.</p>
+<p>If performance improves because we've introduced an additional control, it doesn't mean the agent itself is performing any better. That distinction should inform whether further development is needed and whether the additional control should remain in place.</p>
+<p>Human intervention can contribute to the ongoing improvement of an AI-enabled process, provided we capture and make use of what people learn through their involvement.</p>
+<h2>Designing oversight that people can sustain</h2>
+<p>Assigning someone responsibility for oversight doesn't establish that they're capable of performing it effectively.</p>
+<p>A process owner receiving frequent notifications about minor exceptions may have difficulty distinguishing them from more significant problems. Employees reviewing large volumes of AI-generated findings may have limited time to investigate individual cases.</p>
+<p>Alert fatigue and review bottlenecks should prompt us to examine how oversight has been designed, rather than simply expecting people to be more attentive. Effective oversight accounts for the volume of work people need to review, the time available to make decisions and the effort required to act.</p>
+<p>Research by Buçinca, Malaya and Gajos found that interaction techniques encouraging people to think independently reduced overreliance on AI recommendations. However, some of the more effective techniques received less favorable ratings from participants [<a href="#ref-3">3</a>]. The research examined individual decisions rather than agent supervision, but it illustrates a tradeoff worth considering when designing human oversight. An interaction that improves decision quality may also introduce additional effort.</p>
+<p>There will also be circumstances in which automated safeguards need to respond more quickly than a person could. An agent attempting an unauthorized action or exceeding an established resource limit may need to be stopped automatically.</p>
+<p>Other applications may require little more than periodic evaluation and a practical way for employees to report problems.</p>
+<p>The effort required to oversee AI should reflect the nature of the work and the consequences of failure. Human control doesn't require someone to watch every activity an agent performs.</p>
+<h2>Designing for human control</h2>
+<p>As organizations introduce AI into their operations, we should give as much attention to how people will manage these solutions as we do to how the solutions will perform their assigned work.</p>
+<p>Process owners need to be able to recognize changes in performance, investigate problems, intervene when necessary and manage the work affected by those interventions. They also need to determine whether the actions they've taken have been effective.</p>
+<p>Designing these capabilities brings together human-centered design, process engineering, technology implementation and governance.</p>
+<p>Human control is a capability we design into an AI-enabled process, not simply a responsibility we assign to someone.</p>
+<p>Establishing these capabilities consistently across an organization, while accommodating different uses of AI and their consequences, is the subject of the final article in this series.</p>
+
+
+        </div>
+        <aside class="article-author"><h2>About the author</h2><p>John Molendyk is the founder and principal consultant at <a href="https://flowhaus.ai">Flowhaus.ai</a>. With more than 20 years of experience across financial services, healthcare and technology, his work brings together AI governance, process engineering, human-centered design and enterprise technology implementation. He focuses on helping organizations rethink how work is done, designing AI-enabled processes that are effective, reliable and appropriately governed.</p></aside>
+        <section class="article-refs" aria-labelledby="refs-h"><h2 id="refs-h">References</h2><ol><li id="ref-1">NIST. (2026). Challenges to the Monitoring of Deployed AI Systems. NIST AI 800-4. <a href="https://doi.org/10.6028/NIST.AI.800-4">https://doi.org/10.6028/NIST.AI.800-4</a></li><li id="ref-2">Amershi et al. (2019). Guidelines for Human-AI Interaction. Proceedings of CHI. <a href="https://doi.org/10.1145/3290605.3300233">https://doi.org/10.1145/3290605.3300233</a></li><li id="ref-3">Buçinca, Z., Malaya, M. B., &amp; Gajos, K. Z. (2021). To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-Assisted Decision-Making. Proceedings of the ACM on Human-Computer Interaction. <a href="https://doi.org/10.1145/3449287">https://doi.org/10.1145/3449287</a></li></ol></section>
+        <p class="series-link">Part of the series <a href="/insights/moving-forward-with-confidence/">AI Enablement: Moving Forward with Confidence</a></p>
+        <nav class="series-nav" aria-label="Series navigation"><div><a href="/insights/measuring-the-real-value-of-ai/">&larr; Article 10: Measuring the Real Value of AI</a></div><div><a href="/insights/governing-ai-as-an-organizational-capability/">Article 12: Governing AI as an Organizational Capability &rarr;</a></div></nav>
+        <aside class="article-cta">
+          <h2>Want to talk it through?</h2>
+          <p>Book a 30-minute discovery call to talk about where you are with AI and whether I can help.</p>
+          <a class="btn" href="/#contact">Book a discovery call</a>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-frameworks"><p><span>Governance frameworks</span>NIST AI RMF · ISO/IEC 42001 · EU AI Act · OECD AI Principles · Privacy &amp; data governance</p></div>
+    <div class="wrap footer-row">
+      <p>&copy; <span id="year">2026</span> Flowhaus.ai</p>
+      <p><a href="https://www.linkedin.com/in/johnmolendyk" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    </div>
+  </footer>
+  <script src="/page.js?v=20261161"></script>
+</body>
+</html>
