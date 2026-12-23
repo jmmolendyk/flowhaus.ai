@@ -39,6 +39,12 @@
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var current = 0;
 
+    // Fill article cards from the Insights data so titles, summaries and dates stay in one place.
+    $$(".explore-resources li[data-slug]", root).forEach(function (li) {
+      var c = window.FlowhausInsightCard && window.FlowhausInsightCard(li.getAttribute("data-slug"));
+      if (c) { li.textContent = ""; li.appendChild(c); }
+    });
+
     function show(i, focus, animate) {
       tabs.forEach(function (t, n) {
         t.setAttribute("aria-selected", String(n === i));

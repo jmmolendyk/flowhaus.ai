@@ -25,7 +25,7 @@
     for (var i = 0; i < TOPICS.length; i++) if (TOPICS[i].key === k) return TOPICS[i].label;
     return "";
   }
-  function card(item) {
+  function card(item, compact) {
     var a = el("a", "insight-card");
     a.href = "/insights/" + item.slug + "/";
     a.appendChild(el("span", "insight-type", item.type || "Article"));
@@ -35,7 +35,7 @@
     if (tops.length) a.setAttribute("data-topic", tops[0]);
     var tags = el("span", "insight-tags");
     tops.forEach(function (k) { tags.appendChild(el("span", "tag tag-topic t-" + k, topicLabel(k))); });
-    (item.keywords || []).filter(function (w) {
+    (compact ? [] : (item.keywords || [])).filter(function (w) {
       return !tops.some(function (k) { return topicLabel(k).toLowerCase() === w.toLowerCase(); });
     }).slice(0, 3).forEach(function (w) {
       tags.appendChild(el("span", "tag", w.charAt(0).toUpperCase() + w.slice(1)));
@@ -44,6 +44,11 @@
     a.appendChild(el("span", "insight-meta", [fmt(item.date), item.readTime].filter(Boolean).join(" · ")));
     return a;
   }
+  // Used by the homepage exploration panels: window.FlowhausInsightCard(slug) -> card element or null.
+  window.FlowhausInsightCard = function (slug) {
+    for (var i = 0; i < all.length; i++) if (all[i].slug === slug) return card(all[i], true);
+    return null;
+  };
   function render(target, items) {
     target.textContent = "";
     items.forEach(function (i) { target.appendChild(card(i)); });
