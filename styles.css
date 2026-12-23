@@ -907,3 +907,30 @@ html:has(.gov-page){scroll-padding-top:118px}
   .evi-card{grid-template-columns:1fr;gap:8px}
 }
 .appr-page #practice .btn-row{margin-top:28px}
+
+/* Services index */
+.svc-index .gov-head{padding-bottom:36px}
+.svc-index .gov-head .lede+.lede{margin-top:.8em}
+.svc-index .section{padding:64px 0}
+.svc-block{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+.svc-q{margin:.2em 0 .9em;font-size:1.2rem;font-weight:600;color:var(--green);line-height:1.35}
+.svc-p{margin:0;color:var(--muted);max-width:56ch}
+.svc-side{background:#fff;border:1px solid var(--line);border-top:3px solid var(--green);border-radius:var(--radius);padding:24px 26px}
+.svc-h{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--steel);margin:0 0 12px;font-weight:500}
+.svc-areas{margin:0;padding:0;list-style:none}
+.svc-areas li{padding:9px 0 9px 22px;border-top:1px solid var(--line);position:relative}
+.svc-areas li:first-child{border-top:0}
+.svc-areas li::before{content:"";position:absolute;left:2px;top:1.05em;width:8px;height:8px;background:var(--green);border-radius:2px}
+.svc-out{margin:16px 0 0;padding:14px 16px;background:var(--mint);border:1px solid #CBDDD2;border-radius:var(--radius);font-size:.95rem}
+.svc-index #expertise .btn-row{margin-top:28px}
+@media(max-width:860px){.svc-block{grid-template-columns:1fr;gap:24px}}
+
+/* Eight-item nav: no wrapping; collapse to the menu below 1040px */
+.nav a{white-space:nowrap}
+@media(max-width:1040px){
+  .nav-toggle{display:block}
+  .nav{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;align-items:flex-start;gap:0;background:#fff;padding:10px 24px 22px;border-bottom:1px solid var(--line)}
+  .nav.open{display:flex}
+  .nav a{padding:12px 0;width:100%}
+  .nav .btn{width:auto;margin-top:8px}
+}

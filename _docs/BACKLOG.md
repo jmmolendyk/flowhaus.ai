@@ -40,3 +40,7 @@ Open items and decisions to revisit. Newest phase first. Move items to Done when
 - [ ] Header CTA is now "Get in touch" site-wide (homepage no longer opens the Calendly popup from the header; it scrolls to #contact).
 - [ ] _docs/PRD.md still says "Book a call" in its nav description.
 - [ ] Height: desktop 10756 -> 5074px (-53%); mobile 16242 -> 8967px (-45%).
+
+## Services page (built, awaiting push)
+- [ ] New /services/ index page (copy as supplied); added to sitemap.xml. Not linked from the nav (structure unchanged) or the homepage yet: decide where it should be linked (e.g. homepage services section "Explore our services" button, nav).
+- [ ] The six older pages under /services/<slug>/ (governance-era positioning) are untouched and are now orphaned from any index; decide whether to keep, redirect or retire.
