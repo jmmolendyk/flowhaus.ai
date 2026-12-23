@@ -8,7 +8,7 @@ Open items and decisions to revisit. Newest phase first. Move items to Done when
 - [ ] **Remaining old positioning in homepage metadata.** Title, meta description and Open Graph text are updated (Phase 3). Still old: JSON-LD (Organization description "AI enablement and responsible AI"; Person jobTitle "Principal Consultant, AI Enablement and Governance"), og-image artwork and its alt text ("Adaptive AI governance..."), and twitter tags (no title/description set).
 - [ ] **Applied Work has no "Explore our work" CTA.** No destination exists and placeholder pages are out of bounds. Options: build a /work/ page from the four cases, or drop the CTA from the spec.
 - [ ] **Nav label "Past work"** still points to the Applied Work section. Rename when navigation is revisited. "AI Governance" nav link now goes to /governance/.
-- [ ] **Hero credentials band** (20+ years statement and AIGP / ISO 42001 / CIPM chips) kept because the spec was silent. Decide keep, move or remove.
+- [ ] **Hero "20+ years" statement band** kept; the credential chips strip beneath it was removed (Dec 23). Decide whether to keep the statement.
 - [ ] **Business value topic resources are a loose fit.** Cards point to "AI Governance as an Enabler of Business Value" and "Realizing the Value of AI"; nothing published is an opportunity assessment or business case. Needs a real resource.
 - [ ] **Exploration cards dropped the /process/ link** from Workflow design (two article cards now). Reinstate as a card if wanted.
 - [ ] **Agent Workflow Card** (Workflow design topic) is unpublished, so it is not shown. Add as a resource when published.
