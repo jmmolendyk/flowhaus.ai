@@ -805,3 +805,9 @@ html:has(.gov-page){scroll-padding-top:118px}
   .svc-trio{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){.explore-panel,.explore-tab{transition:none}}
+
+/* Homepage Phase 2 */
+.work-group{font-family:var(--mono);font-weight:500;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--steel);margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.work-group:not(:first-child){margin-top:40px}
+.strip-intro{margin:8px 0 0;color:var(--muted);max-width:60ch}
+#approach .principles h3{font-size:1.05rem}

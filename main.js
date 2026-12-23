@@ -161,31 +161,47 @@
   }
 
   if (cases.length) {
-    var grid = $("#case-grid");
+    var groupsEl = $("#case-groups");
+    var groups = [], byName = {};
     cases.forEach(function (c, i) {
-      var card = el("button", "case-card");
-      card.type = "button";
-      card.setAttribute("aria-haspopup", "dialog");
-      if (c.org) {
-        var head = el("div", "case-head");
-        if (c.logo) head.appendChild(logoImg(c));
-        else head.appendChild(el("span", "case-org", c.org));
-        if (c.period) head.appendChild(el("span", "case-period", c.period));
-        card.appendChild(head);
-      }
-      if (c.category) card.appendChild(el("span", "case-cat", c.category));
-      card.appendChild(el("h3", "", c.title));
-      card.appendChild(el("p", "", c.summary));
-      if (c.metric) {
-        var mt = el("div", "case-metric");
-        mt.appendChild(el("strong", "", c.metric.value));
-        mt.appendChild(el("span", "", c.metric.label));
-        card.appendChild(mt);
-      }
-      if (c.tags && c.tags.length) card.appendChild(tagList(c.tags));
-      card.appendChild(el("span", "more", "Read the details →"));
-      card.addEventListener("click", function () { openCase(i, card); });
-      grid.appendChild(card);
+      var g = c.group || "Prior professional experience, before Flowhaus.ai";
+      if (!byName[g]) { byName[g] = { name: g, items: [] }; groups.push(byName[g]); }
+      byName[g].items.push([c, i]);
+    });
+    groups.forEach(function (g) {
+      var gh = el("h3", "work-group", g.name);
+      gh.id = "wg-" + groups.indexOf(g);
+      var grid = el("div", "case-grid");
+      grid.setAttribute("role", "group");
+      grid.setAttribute("aria-labelledby", gh.id);
+      groupsEl.appendChild(gh);
+      groupsEl.appendChild(grid);
+      g.items.forEach(function (pair) {
+        var c = pair[0], i = pair[1];
+        var card = el("button", "case-card");
+        card.type = "button";
+        card.setAttribute("aria-haspopup", "dialog");
+        if (c.org) {
+          var head = el("div", "case-head");
+          if (c.logo) head.appendChild(logoImg(c));
+          else head.appendChild(el("span", "case-org", c.org));
+          if (c.period) head.appendChild(el("span", "case-period", c.period));
+          card.appendChild(head);
+        }
+        if (c.category) card.appendChild(el("span", "case-cat", c.category));
+        card.appendChild(el("h3", "", c.title));
+        card.appendChild(el("p", "", c.summary));
+        if (c.metric) {
+          var mt = el("div", "case-metric");
+          mt.appendChild(el("strong", "", c.metric.value));
+          mt.appendChild(el("span", "", c.metric.label));
+          card.appendChild(mt);
+        }
+        if (c.tags && c.tags.length) card.appendChild(tagList(c.tags));
+        card.appendChild(el("span", "more", "Read the details \u2192"));
+        card.addEventListener("click", function () { openCase(i, card); });
+        grid.appendChild(card);
+      });
     });
     workSection.hidden = false;
     $$('[data-needs="work"]').forEach(function (n) { n.hidden = false; });
@@ -204,7 +220,7 @@
       modalContent.insertBefore(el("p", "case-meta", [c.org, c.role, c.period].filter(Boolean).join(" \u00b7 ")), h);
     }
     if (c.tags && c.tags.length) modalContent.appendChild(tagList(c.tags));
-    [["Context", c.context], ["Challenge", c.challenge], ["What I did", c.approach], ["Results", c.results], ["What it unlocked", c.outcome], ["Why it matters for AI governance", c.relevance]]
+    [["Context", c.context], ["Challenge", c.challenge], ["What I did", c.approach], ["Results", c.results], ["What it unlocked", c.outcome], ["Why it matters for AI work", c.relevance]]
       .forEach(function (pair) {
         var v = pair[1];
         if (!v || (Array.isArray(v) && !v.length)) return;
