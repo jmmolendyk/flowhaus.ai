@@ -926,3 +926,76 @@ html:has(.gov-page){scroll-padding-top:118px}
 @media(max-width:860px){.svc-block{grid-template-columns:1fr;gap:24px}}
 
 .nav a{white-space:nowrap}
+
+/* Progressive AI Governance (refined) */
+.prog-page .two-col{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:20px;max-width:100ch}
+.prog-page .two-col p{margin:0;color:var(--muted)}
+.prog-page .support-stmt-box{margin-top:28px;padding:18px 22px;border-left:3px solid var(--green);background:#fff;border-radius:0 var(--radius) var(--radius) 0;max-width:88ch}
+.prog-page .support-stmt-box p{margin:0 0 .6em}
+.prog-page .support-stmt-box p:last-child{margin:0;color:var(--muted)}
+.prog-page .sd-uses{margin:.7em 0 0;font-size:.92rem;color:var(--muted)}
+.prog-page .sd-uses strong{color:var(--ink)}
+.prog-page .lvl-note{margin:14px 0 0;font-size:.88rem;color:var(--muted);max-width:80ch}
+.prog-page .sub-h{display:none}
+.impl-fig{margin:30px 0 0}
+.impl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:i}
+.impl li{background:#fff;border:1px solid var(--line);border-top:3px solid var(--green);border-radius:var(--radius);padding:16px 16px 14px}
+.impl h3{font-size:1rem;margin-bottom:.4em}
+.impl p{margin:0;font-size:.92rem;color:var(--muted)}
+.impl-loop{margin:14px 0 0;padding:12px 16px;border:1px dashed var(--green);border-radius:var(--radius);background:#fff;font-size:.93rem;color:var(--muted)}
+.impl-loop span{color:var(--green);font-weight:700;margin-right:6px}
+.layers{margin:28px 0 0;max-width:760px}
+.layer{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px}
+.layer-mid{background:var(--mint);border-color:#CBDDD2;border-left:4px solid var(--green)}
+.layer h3{font-size:1.05rem;margin-bottom:.3em}
+.layer p{margin:0;color:var(--muted);font-size:.95rem}
+.layer .layer-ref{margin-top:.5em;font-size:.88rem;color:var(--steel)}
+.layer-link{text-align:center;font-size:1.3rem;line-height:1.6;color:var(--green)}
+.prog-page #practice .btn-row{margin-top:28px}
+@media(max-width:980px){.impl{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.prog-page .two-col{grid-template-columns:1fr;gap:14px}.impl{grid-template-columns:1fr}}
+.svc-method{margin:14px 0 0;font-size:.9rem;color:var(--muted)}.svc-method a{font-weight:600;color:var(--green);text-underline-offset:3px}
+.prog-page .stage-details{gap:14px}
+.prog-page .sd{grid-template-columns:2fr 5fr}
+.prog-page .sd-art{padding:14px}
+.prog-page .sd-body{padding:18px 26px 20px}
+.prog-page .sd-body h3{font-size:1.3rem}
+.prog-page .rt-fig{margin-bottom:24px;padding:20px 24px 14px}
+.prog-page .factors{margin-top:28px;grid-template-columns:repeat(5,1fr);gap:20px}
+.prog-page .factors li,.prog-page .factors li:nth-child(4),.prog-page .factors li:nth-child(5){grid-column:auto}
+.prog-page .factors .ico{margin-bottom:10px}
+.prog-page .support-stmt{margin-top:22px}
+.prog-page .lvl-table{margin-top:22px}
+.prog-page .biz-list{margin-top:26px}
+@media(max-width:1100px){.prog-page .factors{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:980px){.prog-page .factors{grid-template-columns:repeat(2,1fr)}.prog-page .sd{grid-template-columns:1fr}.prog-page .sd-art{padding:12px}.prog-page .sd-art img{max-width:260px}}
+@media(max-width:640px){.prog-page .factors{grid-template-columns:1fr}}
+.prog-page .rt-svg{max-width:720px}
+.prog-page .biz-list li{padding:14px 22px}
+.prog-page .evi-why{font-size:.9rem;margin-bottom:6px}
+.prog-page .layer{padding:14px 20px}
+.prog-page .layer-link{line-height:1.3}
+@media(min-width:981px){
+  .prog-page .stage-details{grid-template-columns:repeat(3,1fr);gap:16px}
+  .prog-page .sd{grid-template-columns:1fr}
+  .prog-page .sd-art{padding:0;border-right:0;border-bottom:1px solid #E3EDE7;height:120px;overflow:hidden}
+  .prog-page .sd-art img{max-width:none;width:100%;height:120px;object-fit:cover;border-radius:0}
+  .prog-page .sd-body{border-top:0;margin-top:0;padding:18px 22px 20px;border-top:0}
+  .prog-page .sd{border-top:6px solid #BFDCCB}
+  .prog-page .sd-2{border-top-color:#4A7A62}.prog-page .sd-3{border-top-color:var(--green)}
+}
+.prog-page .section{padding:48px 0}
+.prog-page .gov-head{padding:36px 0 20px}
+.prog-page .gov-head .lede+.lede{margin-top:.7em}
+.prog-page .evi-row{margin-top:22px}
+@media(max-width:700px){
+  .prog-page .section{padding:36px 0}
+  .prog-page .factors .ico{display:none}
+  .prog-page .factors{gap:14px}
+  .prog-page .factors li{padding-top:12px}
+  .prog-page .sd-art{height:96px;overflow:hidden;padding:0}
+  .prog-page .sd-art img{max-width:none;width:100%;height:96px;object-fit:cover;border-radius:0}
+  .prog-page .evi-card{padding:14px 16px}
+  .prog-page .biz-list li{padding:12px 16px}
+}
+@media(min-width:981px){.prog-page .sd{grid-template-rows:121px 1fr}}
