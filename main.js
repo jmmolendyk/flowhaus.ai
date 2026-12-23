@@ -120,8 +120,8 @@
     el.addEventListener("click", openBooking);
   });
 
-  if (CALENDLY_URL) {
-    var inline = $("#calendly-inline");
+  var inline = $("#calendly-inline");
+  if (CALENDLY_URL && inline) {
     inline.hidden = false;
     var fb = $("#calendly-fallback");
     fb.hidden = false;
