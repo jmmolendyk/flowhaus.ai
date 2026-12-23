@@ -31,3 +31,12 @@ Open items and decisions to revisit. Newest phase first. Move items to Done when
 - Phase 2 homepage: Our Approach, Applied Work, Insights, removal of Optimize / AI Governance / Progressive sections.
 - Phase 1 homepage: hero, interactive exploration, services.
 - Article illustrations for Articles 1–12; 13-article Insights series with topic filters.
+
+## Approach page refinement (built, awaiting push)
+- [ ] **Confirm:** "Approach page" = /process/ (URL unchanged). Title/meta/og updated to "Our Approach"; JSON-LD name updated.
+- [ ] Dropped on-page section nav and scope note; FAQ folded into two short "Do we need..." / "Is a human in the loop enough?" notes (my wording, not from the spec: confirm or remove).
+- [ ] **McKinsey 2026 survey exists**; page cites the 2025 report. Decide whether to update the cites.
+- [ ] Removed from page (kept in git tag `pre-approach-refinement`): Deloitte 48%, ISO 9241-210, EU AI Act Art. 14, Laux & Ruschemeier, IMDA v1.5, reading list, FAQ.
+- [ ] Header CTA is now "Get in touch" site-wide (homepage no longer opens the Calendly popup from the header; it scrolls to #contact).
+- [ ] _docs/PRD.md still says "Book a call" in its nav description.
+- [ ] Height: desktop 10756 -> 5074px (-53%); mobile 16242 -> 8967px (-45%).
