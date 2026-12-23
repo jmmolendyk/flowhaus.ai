@@ -812,3 +812,6 @@ html:has(.gov-page){scroll-padding-top:118px}
 .work-group:not(:first-child){margin-top:40px}
 .strip-intro{margin:8px 0 0;color:var(--muted);max-width:60ch}
 #approach .principles h3{font-size:1.05rem}
+.explore-all{display:inline-block;margin-top:18px;font-family:var(--mono);font-size:.78rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--green);text-decoration:none;border-bottom:2px solid transparent}
+.explore-all:hover,.explore-all:focus-visible{border-bottom-color:var(--gold)}
+.explore-all::after{content:" \2192"}
