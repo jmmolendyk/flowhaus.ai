@@ -29,6 +29,65 @@
     });
   });
 
+
+  // ---- Interactive exploration (homepage) -------------------------------
+  (function () {
+    var root = $("#explore");
+    if (!root) return;
+    var tabs = $$('[role="tab"]', root), panels = $$('[role="tabpanel"]', root);
+    var holder = $(".explore-panels", root);
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var current = 0;
+
+    function show(i, focus, animate) {
+      tabs.forEach(function (t, n) {
+        t.setAttribute("aria-selected", String(n === i));
+        t.tabIndex = n === i ? 0 : -1;
+      });
+      panels.forEach(function (p, n) { p.hidden = n !== i; });
+      var p = panels[i];
+      if (animate && !reduce) {
+        p.classList.add("is-entering");
+        void p.offsetHeight;
+        p.classList.remove("is-entering");
+      }
+      current = i;
+      if (focus) tabs[i].focus();
+    }
+
+    // Keep the content area one height so switching topics does not move the page.
+    function fixHeight() {
+      holder.style.minHeight = "";
+      var max = 0;
+      panels.forEach(function (p) {
+        var was = p.hidden; p.hidden = false;
+        max = Math.max(max, p.offsetHeight);
+        p.hidden = was;
+      });
+      var cs = getComputedStyle(holder);
+      holder.style.minHeight = (max + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom) + parseFloat(cs.borderTopWidth) + parseFloat(cs.borderBottomWidth)) + "px";
+    }
+
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(i, false, true); });
+      t.addEventListener("keydown", function (e) {
+        var n = tabs.length, k = e.key, to = null;
+        if (k === "ArrowDown" || k === "ArrowRight") to = (current + 1) % n;
+        else if (k === "ArrowUp" || k === "ArrowLeft") to = (current - 1 + n) % n;
+        else if (k === "Home") to = 0;
+        else if (k === "End") to = n - 1;
+        if (to !== null) { e.preventDefault(); show(to, true, true); }
+      });
+    });
+
+    root.classList.add("is-ready");
+    show(0, false, false);
+    fixHeight();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fixHeight);
+    var t;
+    window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(fixHeight, 120); });
+  })();
+
   // ---- Calendly ----------------------------------------------------------
   var calendlyLoaded = false;
   function loadCalendly(cb) {
